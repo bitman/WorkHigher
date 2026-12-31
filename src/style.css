@@ -34,21 +34,21 @@
   --primary: oklch(45% 0.15 260);
   --primary-foreground: oklch(98% 0 0);
   --secondary: oklch(98% 0.001 286.375);
-  --secondary-foreground: oklch(40% 0.015 65);
+  --secondary-foreground: oklch(35% 0.02 260);
   --accent: oklch(96.7% 0.001 286.375);
   --accent-foreground: oklch(14.1% 0.005 285.823);
   --background: oklch(100% 0 0);
-  --foreground: oklch(23.5% 0.015 65);
+  --foreground: oklch(22% 0.02 260);
   --card: oklch(100% 0 0);
-  --card-foreground: oklch(23.5% 0.015 65);
+  --card-foreground: oklch(22% 0.02 260);
   --popover: oklch(100% 0 0);
-  --popover-foreground: oklch(23.5% 0.015 65);
+  --popover-foreground: oklch(22% 0.02 260);
   --muted: oklch(96.7% 0.001 286.375);
-  --muted-foreground: oklch(55.2% 0.016 285.938);
+  --muted-foreground: oklch(41% 0.03 260);
   --destructive: oklch(57.7% 0.245 27.325);
   --destructive-foreground: oklch(98.5% 0 0);
-  --border: oklch(92% 0.004 286.32);
-  --input: oklch(92% 0.004 286.32);
+  --border: oklch(88% 0.008 260);
+  --input: oklch(88% 0.008 260);
   --ring: oklch(62.3% 0.214 259.815);
   --radius: 1rem;
   --font-sans: "Inter", sans-serif;
@@ -59,15 +59,15 @@
   --primary: var(--color-blue-700);
   --primary-foreground: var(--color-blue-50);
   --background: oklch(14.1% 0.005 285.823);
-  --foreground: oklch(85% 0.005 65);
+  --foreground: oklch(88% 0.005 65);
   --card: oklch(21% 0.006 285.885);
-  --card-foreground: oklch(85% 0.005 65);
+  --card-foreground: oklch(88% 0.005 65);
   --popover: oklch(21% 0.006 285.885);
-  --popover-foreground: oklch(85% 0.005 65);
+  --popover-foreground: oklch(88% 0.005 65);
   --secondary: oklch(24% 0.006 286.033);
-  --secondary-foreground: oklch(70% 0.005 65);
+  --secondary-foreground: oklch(78% 0.005 65);
   --muted: oklch(27.4% 0.006 286.033);
-  --muted-foreground: oklch(70.5% 0.015 286.067);
+  --muted-foreground: oklch(75% 0.015 286.067);
   --accent: oklch(27.4% 0.006 286.033);
   --accent-foreground: oklch(92% 0.005 65);
   --destructive: oklch(70.4% 0.191 22.216);
@@ -86,6 +86,8 @@
   body {
     background-color: var(--background);
     font-family: var(--font-sans);
+    font-size: 1.125rem;
+    line-height: 1.65;
     color: var(--foreground);
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
@@ -170,6 +172,8 @@
   body {
     background: #ffffff !important;
     color: #0f172a !important;
+    font-size: 1rem !important;
+    line-height: 1.5 !important;
     -webkit-print-color-adjust: exact;
     print-color-adjust: exact;
   }
