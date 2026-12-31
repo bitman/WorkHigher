@@ -1,79 +1,110 @@
 <script setup lang="ts">
 import { Heart, Mail, Phone } from "lucide-vue-next";
 
+const logoSrc = "./images/freedom-flow-logo.png";
 const currentYear = new Date().getFullYear();
 </script>
 
 <template>
   <footer class="bg-slate-900 text-slate-200 py-12 mt-auto print:hidden">
     <div class="container mx-auto px-4">
-      <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-8">
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-10 mb-8">
         <div>
-          <h3
-            class="text-xl font-heading font-bold text-white mb-4 flex items-center gap-2"
-          >
-            <span
-              class="w-8 h-8 rounded-full bg-primary flex items-center justify-center text-white text-sm"
+          <div class="flex items-center gap-4 mb-4">
+            <div
+              class="bg-[#FAF9F5] rounded-xl px-3 py-2 shadow-sm shrink-0"
             >
-              FF
-            </span>
-            Freedom Flow Fitness
-          </h3>
-          <p class="text-slate-400 mb-4 max-w-xs">
-            Dedicated to helping seniors maintain independence, strength, and
-            vitality through safe, effective exercise.
+              <img
+                :src="logoSrc"
+                alt="Freedom Flow Fitness logo"
+                class="h-14 w-auto object-contain"
+              />
+            </div>
+            <h3 class="text-xl font-heading font-bold text-white leading-snug">
+              Freedom Flow Fitness
+            </h3>
+          </div>
+          <p class="text-base text-slate-300 leading-relaxed max-w-sm">
+            Dedicated to helping older adults maintain independence, strength,
+            and vitality through safe, effective exercise.
           </p>
         </div>
 
         <div>
           <h4 class="text-lg font-bold text-white mb-4">Contact</h4>
-          <ul class="space-y-3">
+          <ul class="space-y-1">
             <li>
               <a
                 href="tel:07837875955"
-                class="flex items-center gap-2 hover:text-primary transition-colors"
+                class="min-h-[44px] inline-flex items-center gap-2.5 text-base text-slate-200 hover:text-white underline-offset-4 hover:underline transition-colors"
               >
-                <Phone class="w-4 h-4" />
+                <Phone class="w-5 h-5 text-blue-300 shrink-0" />
                 <span>07837 875955</span>
               </a>
             </li>
             <li>
-              <span class="flex items-center gap-2 text-slate-400">
-                <Mail class="w-4 h-4" />
-                <span>Available for classes &amp; private sessions</span>
-              </span>
+              <a
+                href="mailto:sue@freedomflow.uk"
+                class="min-h-[44px] inline-flex items-center gap-2.5 text-base text-slate-200 hover:text-white underline-offset-4 hover:underline transition-colors"
+              >
+                <Mail class="w-5 h-5 text-blue-300 shrink-0" />
+                <span>sue@freedomflow.uk</span>
+              </a>
+            </li>
+            <li class="pt-1 text-base text-slate-300">
+              Available for classes &amp; private sessions
             </li>
           </ul>
         </div>
 
         <div>
           <h4 class="text-lg font-bold text-white mb-4">Quick Links</h4>
-          <ul class="space-y-2">
+          <ul class="space-y-0.5">
             <li>
-              <a href="#home" class="hover:text-primary transition-colors">
+              <a
+                href="#home"
+                class="min-h-[44px] inline-flex items-center text-base text-slate-200 hover:text-white underline-offset-4 hover:underline transition-colors"
+              >
                 Home
               </a>
             </li>
             <li>
-              <a href="#schedule" class="hover:text-primary transition-colors">
+              <a
+                href="#classes"
+                class="min-h-[44px] inline-flex items-center text-base text-slate-200 hover:text-white underline-offset-4 hover:underline transition-colors"
+              >
+                Classes
+              </a>
+            </li>
+            <li>
+              <a
+                href="#schedule"
+                class="min-h-[44px] inline-flex items-center text-base text-slate-200 hover:text-white underline-offset-4 hover:underline transition-colors"
+              >
                 Weekly Schedule
               </a>
             </li>
             <li>
               <a
                 href="#testimonials"
-                class="hover:text-primary transition-colors"
+                class="min-h-[44px] inline-flex items-center text-base text-slate-200 hover:text-white underline-offset-4 hover:underline transition-colors"
               >
                 Testimonials
               </a>
             </li>
             <li>
-              <a href="#exercises" class="hover:text-primary transition-colors">
+              <a
+                href="#exercises"
+                class="min-h-[44px] inline-flex items-center text-base text-slate-200 hover:text-white underline-offset-4 hover:underline transition-colors"
+              >
                 Exercise Library
               </a>
             </li>
             <li>
-              <a href="#safety" class="hover:text-primary transition-colors">
+              <a
+                href="#safety"
+                class="min-h-[44px] inline-flex items-center text-base text-slate-200 hover:text-white underline-offset-4 hover:underline transition-colors"
+              >
                 Safety Guidelines
               </a>
             </li>
@@ -82,13 +113,13 @@ const currentYear = new Date().getFullYear();
       </div>
 
       <div
-        class="border-t border-slate-800 pt-8 flex flex-col md:flex-row justify-between items-center gap-4 text-sm text-slate-500"
+        class="border-t border-slate-700 pt-6 flex flex-col md:flex-row justify-between items-center gap-4 text-base text-slate-300"
       >
         <p>&copy; {{ currentYear }} Freedom Flow Fitness. All rights reserved.</p>
-        <p class="flex items-center gap-1">
+        <p class="flex items-center gap-1.5">
           Made with
-          <Heart class="w-3 h-3 text-red-500 fill-red-500" />
-          for seniors everywhere
+          <Heart class="w-4 h-4 text-red-400 fill-red-400" />
+          for older adults everywhere
         </p>
       </div>
     </div>
