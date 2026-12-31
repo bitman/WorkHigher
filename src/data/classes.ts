@@ -89,7 +89,7 @@ export const classScheduleByDay: ClassDayGroup[] = [
       {
         type: "Strength & Balance",
         shortType: "S&B",
-        location: "Holy Innocence, Foley Park",
+        location: "Holy Innocents, Foley Park",
         day: "Wednesday",
         time: "1:30–2:30pm",
         price: "£5",
@@ -97,7 +97,7 @@ export const classScheduleByDay: ClassDayGroup[] = [
       {
         type: "Strength & Balance",
         shortType: "S&B",
-        location: "Holy Innocence, Foley Park",
+        location: "Holy Innocents, Foley Park",
         day: "Wednesday",
         time: "3–4pm",
         price: "£5",
