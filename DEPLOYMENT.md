@@ -1,48 +1,32 @@
-# Deployment Guide
+# Deployment
 
-This repository is configured to automatically deploy to GitHub Pages.
+This site is built from Vue 3 + Vite + TypeScript + Tailwind CSS v4 source and deployed automatically to GitHub Pages (`https://freedomflow.uk`) by `.github/workflows/deploy.yml`.
 
-## Setup
+## Automatic Deployment
 
-To enable deployment:
+Every push or merged pull request to `main` triggers the **Deploy to GitHub Pages** workflow:
 
-1. Go to your GitHub repository settings
-2. Navigate to **Settings > Pages**
-3. Under "Build and deployment", select:
-   - **Source**: GitHub Actions
-4. Save the settings
+1. Checks out `main`
+2. Installs dependencies with `npm ci` (Node 22 LTS)
+3. Runs `npm run build` (`vue-tsc -b && vite build`), outputting static files to `dist/` (including `CNAME`, `images/`, `illustrations/`, and `latest-class-info.pdf`)
+4. Uploads `./dist` as the Pages artifact and deploys it to GitHub Pages
 
-## How it Works
+You can also trigger a deploy manually from the **Actions** tab via **Run workflow**.
 
-The deployment is handled by a GitHub Actions workflow (`.github/workflows/deploy.yml`) that:
+## Local Testing
 
-1. Triggers on every push to the `main` branch
-2. Can also be manually triggered via workflow_dispatch
-3. Uploads the repository contents as a GitHub Pages artifact
-4. Deploys the artifact to GitHub Pages
-
-## Manual Deployment
-
-You can manually trigger a deployment by:
-
-1. Going to the **Actions** tab in your repository
-2. Selecting the "Deploy to GitHub Pages" workflow
-3. Clicking "Run workflow"
-
-## Accessing the Deployed Site
-
-Once deployed, your site will be available at:
-```
-https://bitman.github.io/WorkHigher/
+```bash
+npm ci
+npm run dev
 ```
 
-## Local Development
+To test a production build locally:
 
-This is a static HTML website. To preview locally:
+```bash
+npm run build
+npm run preview
+```
 
-1. Open `index.html` directly in a web browser, or
-2. Use a local web server:
-   ```bash
-   python -m http.server 8000
-   ```
-   Then visit `http://localhost:8000`
+## Rollback
+
+To roll back a release, revert the merge commit on `main` and push; GitHub Actions will automatically redeploy the previous state.
