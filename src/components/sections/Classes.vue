@@ -127,8 +127,7 @@ import { classScheduleByDay } from "@/data/classes";
           </a>
           <a
             href="./latest-class-info.pdf"
-            target="_blank"
-            rel="noopener noreferrer"
+            download="Freedom-Flow-Fitness-Class-Timetable.pdf"
             class="inline-flex items-center justify-center gap-2 rounded-full bg-blue-50 text-primary border border-blue-200 hover:bg-blue-100 font-semibold text-base px-5 min-h-[48px] transition-colors"
           >
             <Download class="w-5 h-5 shrink-0" />
