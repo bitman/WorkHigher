@@ -21,7 +21,6 @@ import TabsTrigger from "@/components/ui/TabsTrigger.vue";
 import TabsContent from "@/components/ui/TabsContent.vue";
 import ExerciseCard from "@/components/exercises/ExerciseCard.vue";
 import Classes from "@/components/sections/Classes.vue";
-import TheraBand from "@/components/sections/TheraBand.vue";
 import Testimonials from "@/components/sections/Testimonials.vue";
 import ProgressTracking from "@/components/sections/ProgressTracking.vue";
 import {
@@ -98,6 +97,7 @@ const exerciseTabs: { value: ExerciseCategoryKey; label: string }[] = [
   { value: "core", label: "Core" },
   { value: "legs", label: "Legs" },
   { value: "taichi", label: "Tai Chi" },
+  { value: "theraband", label: "TheraBand" },
 ];
 
 const selectCategory = (category: ExerciseCategoryKey) => {
@@ -261,10 +261,21 @@ const scrollToId = (id: string) => {
             </div>
           </TabsContent>
         </Tabs>
+
+        <div
+          v-if="activeTab === 'theraband'"
+          class="mt-8 bg-blue-50 rounded-2xl border border-blue-200/80 p-6 flex flex-col sm:flex-row gap-4 items-start"
+        >
+          <ShieldCheck class="w-8 h-8 text-primary shrink-0" />
+          <p class="text-lg text-slate-800 leading-relaxed">
+            <strong class="font-semibold text-slate-900">Staying safe with your band:</strong>
+            check your band for nicks or tears before each use, keep movements
+            slow and breathe normally, and stop if you feel pain. If you are
+            unsure, check with your GP or physiotherapist first.
+          </p>
+        </div>
       </div>
     </section>
-
-    <TheraBand />
 
     <section id="safety" class="container mx-auto px-4 print:hidden">
       <div class="bg-blue-50 rounded-3xl p-8 md:p-12 border border-blue-200/80">
