@@ -14,7 +14,8 @@ export type ExerciseCategoryKey =
   | "balance"
   | "core"
   | "legs"
-  | "taichi";
+  | "taichi"
+  | "theraband";
 
 export const exercisesData: Record<ExerciseCategoryKey, Exercise[]> = {
   sitting: [
@@ -402,6 +403,69 @@ export const exercisesData: Record<ExerciseCategoryKey, Exercise[]> = {
       image: "./illustrations/tai_chi_closing.png",
       category: "Adapted Tai Chi",
       tips: "Finish unhurried and grounded, as if a string still lifts the crown of your head.",
+    },
+  ],
+
+  // Wording adapted from Sue's "Strong & Steady - Strength 6in6" poster
+  // (FFF/Freedom Flow/Printing/6in6-strength-poster.pdf).
+  theraband: [
+    {
+      title: "Seated Row",
+      description: "A seated resistance band exercise for the upper back.",
+      instructions: [
+        "Sit in the front half of your chair with the band around both feet.",
+        "Hold one end of the band in each hand.",
+        "Pull the band towards you, pushing your elbows backwards as far as is comfortable.",
+        "Squeeze your shoulder blades together, keeping your shoulders down.",
+        "Slowly move your arms back to the start.",
+        "Repeat 8–10 times.",
+      ],
+      image: "./illustrations/theraband_seated_row.webp",
+      category: "TheraBand",
+      tips: "Keep sitting tall and avoid leaning backwards as you pull.",
+    },
+    {
+      title: "Chest Press",
+      description: "A seated resistance band exercise for the chest and arms.",
+      instructions: [
+        "Sit in the back of your chair and pass the band around the backrest.",
+        "Hold one end of the band in each hand.",
+        "Start with your hands at your chest and your elbows at shoulder height.",
+        "Push your hands forwards, extending your arms, but do not fully straighten them.",
+        "Bring your hands back towards your chest.",
+        "Repeat 8–10 times.",
+      ],
+      image: "./illustrations/theraband_chest_press.webp",
+      category: "TheraBand",
+      tips: "Make sure the band stays securely around the backrest and does not slip.",
+    },
+    {
+      title: "Bicep Curls",
+      description: "A seated resistance band exercise for the arms.",
+      instructions: [
+        "Sit in the front half of your chair, with the middle of the band beneath your feet.",
+        "Hold one end of the band in each hand, with your hands down by your sides.",
+        "Keeping your elbows tucked into your sides, bring your hands towards your shoulders, like taking a drink.",
+        "Slowly lower your arms back down to your sides.",
+        "Repeat 8–10 times.",
+      ],
+      image: "./illustrations/theraband_bicep_curl.webp",
+      category: "TheraBand",
+      tips: "Keep both feet firmly on the middle of the band so it stays in place.",
+    },
+    {
+      title: "Leg Extension",
+      description: "A seated resistance band exercise for the legs.",
+      instructions: [
+        "Sit tall, place one foot in the centre of the band and hold one end of the band in each hand.",
+        "Raise your knee on the band side and tuck your hands into your hips.",
+        "Keeping your hands at your hips, drive your foot forwards until your leg is extended.",
+        "Return to the start.",
+        "Repeat 8–10 times on each leg.",
+      ],
+      image: "./illustrations/theraband_leg_extension.webp",
+      category: "TheraBand",
+      tips: "Keep your other foot flat on the floor to help you stay steady.",
     },
   ],
 };
