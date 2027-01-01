@@ -16,6 +16,7 @@ const navItems = [
   { label: "Schedule", href: "#schedule" },
   { label: "Testimonials", href: "#testimonials" },
   { label: "Exercises", href: "#exercises" },
+  { label: "TheraBand", href: "#theraband" },
   { label: "Contact", href: "#contact" },
 ];
 
@@ -87,7 +88,7 @@ const handleAvatarError = (event: Event) => {
         </div>
       </div>
 
-      <nav class="hidden lg:flex items-center gap-5" aria-label="Main navigation">
+      <nav class="hidden xl:flex items-center gap-5" aria-label="Main navigation">
         <button
           v-for="item in navItems"
           :key="item.label"
@@ -105,7 +106,7 @@ const handleAvatarError = (event: Event) => {
           href="./latest-class-info.pdf"
           target="_blank"
           rel="noopener noreferrer"
-          class="min-h-[44px] inline-flex items-center px-1.5 text-base font-bold text-primary hover:text-primary/80 transition-colors relative group"
+          class="min-h-[44px] inline-flex items-center px-1.5 text-base font-bold text-primary hover:text-primary/80 transition-colors relative group whitespace-nowrap"
         >
           Class PDF
           <span
@@ -124,7 +125,7 @@ const handleAvatarError = (event: Event) => {
 
       <button
         type="button"
-        class="lg:hidden min-w-[44px] min-h-[44px] inline-flex items-center justify-center rounded-lg text-slate-900 hover:bg-slate-100"
+        class="xl:hidden min-w-[44px] min-h-[44px] inline-flex items-center justify-center rounded-lg text-slate-900 hover:bg-slate-100"
         aria-label="Toggle menu"
         :aria-expanded="mobileMenuOpen"
         @click="mobileMenuOpen = !mobileMenuOpen"
@@ -136,7 +137,7 @@ const handleAvatarError = (event: Event) => {
 
     <div
       v-if="mobileMenuOpen"
-      class="lg:hidden absolute top-full left-0 w-full bg-white border-b border-border shadow-lg mobile-menu-enter"
+      class="xl:hidden absolute top-full left-0 w-full bg-white border-b border-border shadow-lg mobile-menu-enter"
     >
       <div class="container mx-auto px-4 py-4 flex flex-col gap-1">
         <button

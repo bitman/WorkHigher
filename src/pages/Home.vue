@@ -21,6 +21,7 @@ import TabsTrigger from "@/components/ui/TabsTrigger.vue";
 import TabsContent from "@/components/ui/TabsContent.vue";
 import ExerciseCard from "@/components/exercises/ExerciseCard.vue";
 import Classes from "@/components/sections/Classes.vue";
+import TheraBand from "@/components/sections/TheraBand.vue";
 import Testimonials from "@/components/sections/Testimonials.vue";
 import ProgressTracking from "@/components/sections/ProgressTracking.vue";
 import {
@@ -262,6 +263,8 @@ const scrollToId = (id: string) => {
         </Tabs>
       </div>
     </section>
+
+    <TheraBand />
 
     <section id="safety" class="container mx-auto px-4 print:hidden">
       <div class="bg-blue-50 rounded-3xl p-8 md:p-12 border border-blue-200/80">

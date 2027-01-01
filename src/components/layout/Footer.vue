@@ -102,6 +102,14 @@ const currentYear = new Date().getFullYear();
             </li>
             <li>
               <a
+                href="#theraband"
+                class="min-h-[44px] inline-flex items-center text-base text-slate-200 hover:text-white underline-offset-4 hover:underline transition-colors"
+              >
+                TheraBand Exercises
+              </a>
+            </li>
+            <li>
+              <a
                 href="#safety"
                 class="min-h-[44px] inline-flex items-center text-base text-slate-200 hover:text-white underline-offset-4 hover:underline transition-colors"
               >
