@@ -263,7 +263,7 @@ export const exercisesData: Record<ExerciseCategoryKey, Exercise[]> = {
     },
     {
       title: "Hip Strength",
-      description: "An exercise for the hips. This one does not use a band.",
+      description: "An exercise for the thighs and arms.",
       instructions: [
         "Sit tall in the front third of your chair.",
         "If seated, take your feet and knees hip width apart.",
